@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VisionOne - Demo portal za monterje</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="/style.css?v=20260503">
+  <script src="/script.js?v=20260503" defer></script>
+</head>
+<body data-portal>
+  <div class="banner">
+    <div class="container">Demo način – podatki so fiktivni.</div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <a class="brand" href="/" aria-label="Nazaj na VisionOne">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">Vision<span>One</span></span>
+      </a>
+      <div class="header-actions">
+        <a class="cta-btn cta-btn-ghost" href="/">Nazaj na spletno stran</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="portal-boot" class="boot" aria-hidden="true">
+    <div class="boot-panel">
+      <h2 class="boot-title">VisionOne • Portal</h2>
+      <p id="portal-boot-msg" class="boot-msg">Inicializiram sistem…</p>
+      <div class="boot-bar"><div id="portal-boot-bar"></div></div>
+    </div>
+  </div>
+
+  <main class="portal-shell">
+    <aside class="portal-sidebar">
+      <div class="sidebar-group">
+        <div class="sidebar-title">Navigacija</div>
+        <a class="sidebar-link active" href="#overview"><span class="sidebar-dot"></span><span>Pregled</span></a>
+        <a class="sidebar-link" href="#clients"><span class="sidebar-dot"></span><span>Stranke</span></a>
+        <a class="sidebar-link" href="#ips"><span class="sidebar-dot"></span><span>IP log</span></a>
+        <a class="sidebar-link" href="#inventory"><span class="sidebar-dot"></span><span>Skladišče</span></a>
+        <a class="sidebar-link" href="#tools"><span class="sidebar-dot"></span><span>Orodja</span></a>
+        <a class="sidebar-link" href="#kb"><span class="sidebar-dot"></span><span>Baza znanja</span></a>
+      </div>
+      <div class="sidebar-group">
+        <div class="sidebar-title">Opomba</div>
+        <div class="mono">Vsi podatki se naložijo iz data.json in se ne shranjujejo.</div>
+      </div>
+    </aside>
+
+    <section class="portal-main">
+      <div class="portal-top" id="overview">
+        <div>
+          <h1 class="portal-title reveal" data-reveal>Demo Portal za <span class="grad">monterje</span></h1>
+          <p class="portal-sub reveal" data-reveal>Nadzorna plošča + orodja. Vse deluje lokalno v brskalniku (brez backenda).</p>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#tools">Orodja</a>
+          <a class="btn btn-ghost" href="#clients">Stranke</a>
+        </div>
+      </div>
+
+      <section class="dash">
+        <article class="card reveal" data-reveal>
+          <h3>Aktivni projekti</h3>
+          <p class="mono" id="portal-projects">—</p>
+          <div class="divider"></div>
+          <div class="tag ok" id="portal-projects-sub">—</div>
+        </article>
+
+        <article class="card reveal" data-reveal>
+          <h3>Oprema v skladišču</h3>
+          <p class="mono" id="portal-inventory">—</p>
+          <div class="divider"></div>
+          <div class="tag warn" id="portal-inventory-sub">—</div>
+        </article>
+
+        <article class="card reveal" data-reveal>
+          <h3>Status</h3>
+          <p class="mono">VPN • VLAN • NTP</p>
+          <div class="divider"></div>
+          <div class="tag off">Demo</div>
+        </article>
+
+        <article class="card wide reveal" data-reveal id="clients">
+          <h3>Stranke (fiktivno)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Stranka</th>
+                  <th>Lokacija</th>
+                  <th>Kontakt</th>
+                  <th>Sistem</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="clients-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card wide reveal" data-reveal id="ips">
+          <h3>Beleženje IP kamer (fiktivno)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Naprava</th>
+                  <th>IP</th>
+                  <th>VLAN</th>
+                  <th>Zadnji ping</th>
+                  <th>Opomba</th>
+                </tr>
+              </thead>
+              <tbody id="ips-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card wide reveal" data-reveal id="inventory">
+          <h3>Popis opreme + stanje v skladišču (fiktivno)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Artikel</th>
+                  <th>SKU</th>
+                  <th>Na zalogi</th>
+                  <th>Rezervirano</th>
+                  <th>Stanje</th>
+                </tr>
+              </thead>
+              <tbody id="inv-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card full reveal" data-reveal>
+          <h3>Shema lokacij (fiktivno)</h3>
+          <p class="portal-sub">Primeren prikaz postavitve kamer in senzorjev za objekt. To je demo vizualizacija.</p>
+          <div class="map-grid">
+            <div class="zone">
+              <div class="zone-title">Vhod</div>
+              <div class="zone-meta">CAM-FrontGate • SEN-Door</div>
+              <span class="dot d1" aria-hidden="true"></span>
+              <span class="dot v d3" aria-hidden="true"></span>
+            </div>
+            <div class="zone">
+              <div class="zone-title">Dnevna soba</div>
+              <div class="zone-meta">SEN-Motion • WiFi AP</div>
+              <span class="dot v d2" aria-hidden="true"></span>
+            </div>
+            <div class="zone">
+              <div class="zone-title">Garaža</div>
+              <div class="zone-meta">CAM-Garage • SEN-Motion</div>
+              <span class="dot d1" aria-hidden="true"></span>
+              <span class="dot v d2" aria-hidden="true"></span>
+            </div>
+            <div class="zone">
+              <div class="zone-title">Skladišče</div>
+              <div class="zone-meta">CAM-Warehouse • PoE SW-8p</div>
+              <span class="dot d3" aria-hidden="true"></span>
+            </div>
+            <div class="zone">
+              <div class="zone-title">Pisarna</div>
+              <div class="zone-meta">CAM-Office • NVR</div>
+              <span class="dot d1" aria-hidden="true"></span>
+            </div>
+            <div class="zone">
+              <div class="zone-title">Hodnik</div>
+              <div class="zone-meta">SEN-Motion</div>
+              <span class="dot v d3" aria-hidden="true"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card full reveal" data-reveal id="tools">
+          <h3>Delujoča orodja</h3>
+          <div class="tools">
+            <div class="card">
+              <h3>PoE kalkulator</h3>
+              <div class="row">
+                <div class="form-row">
+                  <label class="form-label" for="poe-count">Število naprav</label>
+                  <input class="form-input" id="poe-count" type="number" min="0" value="6">
+                </div>
+                <div class="form-row">
+                  <label class="form-label" for="poe-watts">Poraba na napravo (W)</label>
+                  <input class="form-input" id="poe-watts" type="number" min="0" step="0.1" value="9">
+                </div>
+              </div>
+              <div class="tool-result">Skupaj: <span class="mono" id="poe-result">—</span></div>
+              <div class="tool-result">Priporočeno: <span class="mono" id="poe-headroom">—</span></div>
+            </div>
+
+            <div class="card">
+              <h3>Kalkulator shrambe (HDD)</h3>
+              <div class="row">
+                <div class="form-row">
+                  <label class="form-label" for="storage-cams">Število kamer</label>
+                  <input class="form-input" id="storage-cams" type="number" min="0" value="8">
+                </div>
+                <div class="form-row">
+                  <label class="form-label" for="storage-mbps">Bitna hitrost na kamero (Mbps)</label>
+                  <input class="form-input" id="storage-mbps" type="number" min="0" step="0.1" value="5">
+                </div>
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="storage-days">Dni arhiva</label>
+                <input class="form-input" id="storage-days" type="number" min="0" value="14">
+              </div>
+              <div class="tool-result">Potrebno: <span class="mono" id="storage-result">—</span></div>
+            </div>
+
+            <div class="card">
+              <h3>Generator varnih gesel</h3>
+              <div class="row">
+                <div class="form-row">
+                  <label class="form-label" for="pw-length">Dolžina (10–64)</label>
+                  <input class="form-input" id="pw-length" type="number" min="10" max="64" value="18">
+                </div>
+                <div class="form-row">
+                  <label class="form-label" for="pw-symbols">Simboli</label>
+                  <input id="pw-symbols" type="checkbox" checked style="margin-top:14px">
+                </div>
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="pw-output">Geslo</label>
+                <input class="form-input mono" id="pw-output" type="text" readonly>
+              </div>
+              <div class="btn-row">
+                <button class="btn btn-primary" id="pw-generate" type="button">Generiraj</button>
+                <button class="btn" id="pw-copy" type="button">Kopiraj</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card full reveal" data-reveal>
+          <h3>Simulirana orodja</h3>
+          <p class="portal-sub">Klik sproži animacijo nalaganja in po 3 sekundah izpiše fikitven rezultat.</p>
+          <div class="tools">
+            <div class="card">
+              <h3>IP Scanner</h3>
+              <div class="btn-row">
+                <button class="btn btn-primary" type="button" data-simtool data-result="sim-ip" data-loading="Skeniram…" data-loading-text="Skeniranje omrežja..." data-success="Najdene 3 IP kamere v omrežju (192.168.20.11–.13)">Zaženi</button>
+              </div>
+              <div class="tool-result" id="sim-ip"></div>
+            </div>
+            <div class="card">
+              <h3>Watchdog</h3>
+              <div class="btn-row">
+                <button class="btn btn-primary" type="button" data-simtool data-result="sim-ping" data-loading="Poganjam…" data-loading-text="Ping in analiza..." data-success="Ping OK. Povprečje: 18ms. Izgube: 0%">Zaženi</button>
+              </div>
+              <div class="tool-result" id="sim-ping"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card full reveal" data-reveal id="kb">
+          <h3>Baza znanja (simulacija)</h3>
+          <p class="portal-sub">Seznam “shranjene dokumentacije” in fiktivnih privzetih gesel.</p>
+          <ul id="kb-list" class="glass-list"></ul>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-muted">© 2026 VisionOne • Demo portal</div>
+      <div class="footer-muted">Vsi podatki so fiktivni.</div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,126 @@
+{
+  "site": {
+    "company": {
+      "name": "VisionOne",
+      "email": "info@visionone.si"
+    },
+    "services": [
+      {
+        "id": "videonadzor",
+        "name": "Videonadzor",
+        "summary": "IP kamere, NVR, arhiv in varen oddaljen ogled.",
+        "details": [
+          "projektiranje postavitve (pokritost, koti, IR)",
+          "PoE napajanje + omrežna ureditev (VLAN po želji)",
+          "nastavitev bitrate/codec, retention in obvestil",
+          "oddaljen dostop brez odpiranja portov (VPN)"
+        ],
+        "icon": "camera"
+      },
+      {
+        "id": "alarm",
+        "name": "Brezžični alarm",
+        "summary": "Cone, senzorji, sirena in pametna obvestila.",
+        "details": [
+          "senzorji: PIR, magneti, dim, poplava, SOS",
+          "logika con in scenariji (dan/noč)",
+          "obvestila (app) + preizkus sprožitev",
+          "čista montaža in dokumentacija"
+        ],
+        "icon": "shield"
+      },
+      {
+        "id": "pristop",
+        "name": "Domofoni / kontrola pristopa",
+        "summary": "Pravice, dnevniki, oddaljen odklep in revizijska sled.",
+        "details": [
+          "video domofon + upravljanje uporabnikov",
+          "RFID/APP (odvisno od sistema)",
+          "dnevniki dostopa in pravice",
+          "integracija v omrežje in varnostne nastavitve"
+        ],
+        "icon": "key"
+      },
+      {
+        "id": "omrezja",
+        "name": "Omrežja",
+        "summary": "Stabilen Wi‑Fi, PoE, diagnostika in ureditev po željah.",
+        "details": [
+          "odprava težav (izpadi, latenca, pokritost)",
+          "postavitev AP-jev, roaming, segmentacija",
+          "PoE budget in izbira switcha",
+          "VPN za varen oddaljen dostop"
+        ],
+        "icon": "network"
+      }
+    ],
+    "packages": [
+      {
+        "id": "osnovna",
+        "name": "Osnovna Varnost",
+        "badge": "Starter",
+        "featured": false,
+        "price": "od 690€",
+        "features": [
+          "osnovni video ali alarm sistem",
+          "nastavitev aplikacije + uporabnika",
+          "testiranje in primopredaja"
+        ]
+      },
+      {
+        "id": "pametni",
+        "name": "Pametni Dom",
+        "badge": "Najbolj priljubljeno",
+        "featured": true,
+        "price": "od 1.290€",
+        "features": [
+          "videonadzor + obvestila",
+          "brezžični senzorji (cone)",
+          "osnovna omrežna ureditev (Wi‑Fi/PoE)"
+        ]
+      },
+      {
+        "id": "poslovni",
+        "name": "Poslovni Ščit",
+        "badge": "Pro",
+        "featured": false,
+        "price": "od 2.490€",
+        "features": [
+          "več lokacij, več uporabnikov",
+          "NVR arhiv + audit",
+          "VLAN + VPN + politika pravic"
+        ]
+      }
+    ]
+  },
+  "portal": {
+    "projects": [
+      { "name": "Vila Trnovo", "status": "online" },
+      { "name": "Skladišče Moste", "status": "online" },
+      { "name": "Lokal Center", "status": "warning" }
+    ],
+    "clients": [
+      { "client": "Novak d.o.o.", "location": "Ljubljana", "contact": "novak@example.test", "system": "8x IP cam + NVR", "status": "online" },
+      { "client": "Kovač - hiša", "location": "Domžale", "contact": "kovac@example.test", "system": "Wireless alarm", "status": "online" },
+      { "client": "Center Lokal", "location": "Kranj", "contact": "lokal@example.test", "system": "Domofon + pristop", "status": "warning" }
+    ],
+    "cameraIps": [
+      { "device": "CAM-FrontGate", "ip": "192.168.20.11", "vlan": "20", "ping": "18 ms", "note": "Nočni IR OK" },
+      { "device": "CAM-Warehouse", "ip": "192.168.20.12", "vlan": "20", "ping": "24 ms", "note": "Bitrate 6 Mbps" },
+      { "device": "CAM-Office", "ip": "192.168.20.13", "vlan": "20", "ping": "—", "note": "Preveri PoE port" }
+    ],
+    "inventory": [
+      { "item": "PoE Switch 8p (120W)", "sku": "SW-POE-8P-120", "inStock": 6, "reserved": 2, "state": "ok" },
+      { "item": "IP Kamera 4MP (PoE)", "sku": "CAM-4MP-POE", "inStock": 18, "reserved": 8, "state": "ok" },
+      { "item": "NVR 8-kanalni (H.265)", "sku": "NVR-8CH-H265", "inStock": 4, "reserved": 3, "state": "low" },
+      { "item": "Senzor gibanja (PIR)", "sku": "AL-PIR", "inStock": 9, "reserved": 1, "state": "ok" }
+    ],
+    "knowledgeBase": [
+      "Checklist montaže: PoE budget, VLAN, NTP, admin račun, posodobitve",
+      "Vodič: Nastavitev oddaljenega dostopa (VPN / varna povezava)",
+      "Privzeta gesla (DEMO): admin / admin, admin / 12345, user / user",
+      "Standard: Poimenuj kamere (lokacija-smer), nastavi bitrate in retention",
+      "Incident plan: kdo prejme obvestila, kako se potrdi alarm, kdo ima ključe"
+    ]
+  }
+}

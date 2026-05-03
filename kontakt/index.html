@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VisionOne - Kontakt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="/style.css?v=20260503">
+  <script src="/script.js?v=20260503" defer></script>
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container">
+      <a class="brand" href="/" aria-label="VisionOne">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">Vision<span>One</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-label="Meni">
+        <span class="nav-toggle-lines" aria-hidden="true"><span></span></span>
+      </button>
+
+      <nav class="nav" data-nav>
+        <a href="/">Domov</a>
+        <a href="/storitve/">Storitve</a>
+        <a href="/paketi/">Paketi</a>
+        <a href="/trgovina/">Trgovina</a>
+        <a href="/kontakt/">Kontakt</a>
+        <a href="/portal/">Portal</a>
+      </nav>
+
+      <div class="header-actions">
+        <div id="auth-area" class="auth-area">
+          <div id="clerk-user-button"></div>
+          <button id="clerk-sign-in-btn" class="cta-btn" type="button" style="display: none;">Prijava</button>
+        </div>
+        <a class="cta-btn cta-btn-ghost" href="/portal/">Demo portal</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Kontakt">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker" data-reveal>Povpraševanje • Ponudba • Podpora</div>
+          <h1 class="hero-title reveal" data-reveal>Kontaktiraj <span class="grad">VisionOne</span>.</h1>
+          <p class="hero-subtitle reveal" data-reveal>Pošlji osnovne informacije (lokacija, kaj želiš, koliko kamer/senzorjev) in pripravimo predlog rešitve. Ob kliku na Pošlji se odpre tvoj email odjemalec.</p>
+          <div class="hero-cta">
+            <a class="cta-btn" href="#kontakt">Odpri obrazec</a>
+            <a class="cta-btn cta-btn-ghost" href="/storitve/">Poglej storitve</a>
+          </div>
+          <div class="hero-pills">
+            <div class="pill reveal" data-reveal>Odgovor praviloma isti dan</div>
+            <div class="pill reveal" data-reveal>Ogled objekta po dogovoru</div>
+            <div class="pill reveal" data-reveal>Montaža + konfiguracija</div>
+          </div>
+        </div>
+
+        <div class="hero-panel" aria-label="Kontakt podatki">
+          <div class="hero-panel-top">
+            <div class="status-dot" aria-hidden="true"></div>
+            <div class="status-title">Kontakt</div>
+            <div class="status-chip">Secure</div>
+          </div>
+          <div class="hero-panel-body">
+            <div class="metric">
+              <div class="metric-label">Email</div>
+              <div class="metric-value">info@visionone.si</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">Območje</div>
+              <div class="metric-value">SI</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">Podpora</div>
+              <div class="metric-value">IT</div>
+            </div>
+          </div>
+          <div class="hero-panel-footer">
+            <div class="mono">Pošljemo jasen predlog + naslednje korake</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="kontakt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Kontaktni obrazec</h2>
+          <p>Ker ni backenda, obrazec pošlje mailto na info@visionone.si.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card">
+            <h3>Pošlji povpraševanje</h3>
+            <form id="contact-form" action="mailto:info@visionone.si" method="post" enctype="text/plain">
+              <div class="form-row">
+                <label class="form-label" for="contact-name">Ime</label>
+                <input id="contact-name" name="name" type="text" class="form-input" required>
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="contact-email">Email</label>
+                <input id="contact-email" name="email" type="email" class="form-input" required>
+              </div>
+              <div class="form-row">
+                <label class="form-label" for="contact-message">Sporočilo</label>
+                <textarea id="contact-message" name="message" class="form-input" rows="6" required></textarea>
+              </div>
+              <button class="cta-btn" type="submit">Pošlji</button>
+              <div id="contact-status" class="form-hint" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="card">
+            <h3>Kaj vključiti v sporočilo</h3>
+            <ul class="list">
+              <li>lokacija + tip objekta (hiša/podjetje)</li>
+              <li>koliko kamer in kje (vhod, dvorišče, garaža …)</li>
+              <li>koliko dni arhiva posnetkov želiš</li>
+              <li>ali želiš brezžični alarm in katere cone</li>
+              <li>ali potrebuješ ureditev omrežja (Wi‑Fi/PoE)</li>
+            </ul>
+            <div class="divider"></div>
+            <a class="cta-btn cta-btn-ghost" href="/portal/">Preizkusi Demo Portal za monterje</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand-text footer-brand">Vision<span>One</span></div>
+        <div class="footer-muted">Videonadzor • Brezžični alarm • Domofoni • Omrežja</div>
+      </div>
+      <div class="footer-muted">
+        <div>Kontakt: info@visionone.si</div>
+        <div>© 2026 VisionOne</div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="auth-modal" class="modal">
+    <div class="modal-panel">
+      <button class="modal-close" type="button" onclick="toggleAuthModal(false)" aria-label="Zapri">×</button>
+      <div id="clerk-sign-in"></div>
+    </div>
+  </div>
+
+  <script>
+        const CLERK_PUBLISHABLE_KEY = "pk_test_cHJlbWl1bS1yYW0tMzIuY2xlcmsuYWNjb3VudHMuZGV2JA";
+
+        function deriveClerkDomainFromPublishableKey(publishableKey) {
+            try {
+                const parts = publishableKey.split('_');
+                if (parts.length < 3) return null;
+                return atob(parts[2]).slice(0, -1);
+            } catch (e) {
+                return null;
+            }
+        }
+
+        function isClerkConfigured() {
+            return typeof CLERK_PUBLISHABLE_KEY === 'string' && CLERK_PUBLISHABLE_KEY.startsWith('pk_');
+        }
+
+        function isSignedIn() {
+            return Boolean(window.Clerk && window.Clerk.user);
+        }
+
+        function toggleAuthModal(force) {
+            const modal = document.getElementById('auth-modal');
+            if (!modal) return;
+            const next = typeof force === 'boolean' ? force : modal.style.display !== 'block';
+            modal.style.display = next ? 'block' : 'none';
+        }
+
+        let clerkReadyPromise = null;
+
+        function setAuthContent(html) {
+            const signInDiv = document.getElementById('clerk-sign-in');
+            if (!signInDiv) return;
+            signInDiv.innerHTML = html;
+        }
+
+        function waitFor(predicate, timeoutMs) {
+            return new Promise((resolve, reject) => {
+                const start = Date.now();
+                const tick = () => {
+                    try {
+                        if (predicate()) return resolve();
+                    } catch (e) {
+                    }
+                    if (Date.now() - start > timeoutMs) return reject(new Error('timeout'));
+                    requestAnimationFrame(tick);
+                };
+                tick();
+            });
+        }
+
+        function ensureClerkReady() {
+            if (!isClerkConfigured()) return Promise.reject(new Error('not_configured'));
+            if (clerkReadyPromise) return clerkReadyPromise;
+
+            const clerkDomain = deriveClerkDomainFromPublishableKey(CLERK_PUBLISHABLE_KEY);
+            if (!clerkDomain) return Promise.reject(new Error('bad_publishable_key'));
+
+            const ensureScript = (id, src, attrs) => {
+                const existing = document.getElementById(id);
+                if (existing) return;
+                const script = document.createElement('script');
+                script.id = id;
+                script.async = true;
+                script.crossOrigin = 'anonymous';
+                if (attrs) {
+                    Object.entries(attrs).forEach(([k, v]) => script.setAttribute(k, v));
+                }
+                script.src = src;
+                document.head.appendChild(script);
+            };
+
+            ensureScript(
+                'clerk-ui-script',
+                `https://${clerkDomain}/npm/@clerk/ui@1/dist/ui.browser.js`,
+                null
+            );
+            ensureScript(
+                'clerk-js-script',
+                `https://${clerkDomain}/npm/@clerk/clerk-js@latest/dist/clerk.browser.js`,
+                {
+                    'data-clerk-publishable-key': CLERK_PUBLISHABLE_KEY,
+                    'data-clerk-frontend-api': clerkDomain,
+                }
+            );
+
+            clerkReadyPromise = Promise.all([
+                waitFor(() => Boolean(window.__internal_ClerkUICtor), 15000),
+                waitFor(() => Boolean(window.Clerk), 15000),
+            ]).then(async () => {
+                await window.Clerk.load({
+                    ui: { ClerkUI: window.__internal_ClerkUICtor },
+                });
+            });
+
+            return clerkReadyPromise;
+        }
+
+        async function openAuth() {
+            if (!isClerkConfigured()) {
+                alert('Clerk ni nastavljen. V datoteki index.html nastavi CLERK_PUBLISHABLE_KEY.');
+                return;
+            }
+
+            if (window.location && window.location.protocol === 'file:') {
+                alert('Prijava ne deluje, če stran odpreš kot datoteko (file://). Naloži na strežnik (https://visionone.si) ali testiraj prek localhost strežnika.');
+                return;
+            }
+
+            if (window.location && window.location.protocol !== 'https:' && window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1') {
+                alert('Za Clerk prijavo na domeni je potreben HTTPS. Vključi SSL (Let’s Encrypt) na hostingu in odpri https://visionone.si');
+                return;
+            }
+
+            toggleAuthModal(true);
+            setAuthContent('<div style="color: var(--text-gray);">Nalaganje prijave...</div>');
+
+            try {
+                await ensureClerkReady();
+            } catch (e) {
+                setAuthContent('<div style="color: var(--text-gray);">Prijava trenutno ni na voljo. Preveri, da stran teče na https:// in da je domena dodana v Clerk Dashboard.</div>');
+                return;
+            }
+
+            if (window.Clerk && typeof window.Clerk.openSignIn === 'function') {
+                toggleAuthModal(false);
+                window.Clerk.openSignIn({
+                    redirectUrl: window.location.href,
+                });
+                return;
+            }
+
+            if (window.Clerk && typeof window.Clerk.mountSignIn === 'function') {
+                const signInDiv = document.getElementById('clerk-sign-in');
+                if (signInDiv) {
+                    signInDiv.innerHTML = '';
+                    window.Clerk.mountSignIn(signInDiv);
+                    return;
+                }
+            }
+
+            setAuthContent('<div style="color: var(--text-gray);">Prijava se ni uspela naložiti.</div>');
+        }
+
+        function renderAuthUI() {
+            const signInBtn = document.getElementById('clerk-sign-in-btn');
+            const userButtonDiv = document.getElementById('clerk-user-button');
+            if (!signInBtn || !userButtonDiv) return;
+
+            if (!isClerkConfigured()) {
+                signInBtn.style.display = 'inline-flex';
+                signInBtn.disabled = true;
+                signInBtn.onclick = null;
+                userButtonDiv.innerHTML = '';
+                return;
+            }
+
+            if (isSignedIn()) {
+                signInBtn.style.display = 'none';
+                signInBtn.disabled = false;
+                signInBtn.onclick = null;
+                if (window.Clerk && typeof window.Clerk.mountUserButton === 'function' && userButtonDiv.childElementCount === 0) {
+                    window.Clerk.mountUserButton(userButtonDiv);
+                }
+                toggleAuthModal(false);
+            } else {
+                userButtonDiv.innerHTML = '';
+                signInBtn.style.display = 'inline-flex';
+                signInBtn.disabled = false;
+                signInBtn.onclick = openAuth;
+            }
+
+            renderPortalState();
+        }
+
+        function renderPortalState() {
+            const el = document.getElementById('portal-state');
+            if (!el) return;
+
+            if (isSignedIn()) {
+                const firstName = window.Clerk?.user?.firstName;
+                el.innerHTML = `
+                    <div style="color: var(--text-gray); margin-bottom: 1rem;">Pozdravljen${firstName ? `, ${firstName}` : ''}. Portal je v pripravi, dostop bo kmalu omejen na monterje.</div>
+                    <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                        <button class="cta-btn" type="button" onclick="location.href='#kontakt'" style="padding: 0.8rem 1.2rem;">Zanima me dostop</button>
+                        <button class="cta-btn" type="button" onclick="toggleAuthModal(true)" style="padding: 0.8rem 1.2rem; background: rgba(255,255,255,0.08);">Uredi račun</button>
+                    </div>
+                `;
+                return;
+            }
+
+            el.innerHTML = `
+                <div style="color: var(--text-gray); margin-bottom: 1rem;">Za prihodnji dostop v portal se prijavi. Kasneje bomo dodali licenciranje in vloge za monterje.</div>
+                <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                    <button class="cta-btn" type="button" onclick="openAuth()" style="padding: 0.8rem 1.2rem;">Prijava</button>
+                    <button class="cta-btn" type="button" onclick="location.href='#kontakt'" style="padding: 0.8rem 1.2rem; background: rgba(255,255,255,0.08);">Kontakt</button>
+                </div>
+            `;
+        }
+
+        (function initClerk() {
+            if (!isClerkConfigured()) {
+                window.addEventListener('load', renderAuthUI);
+                return;
+            }
+
+            window.addEventListener('load', renderAuthUI);
+            window.addEventListener('load', () => {
+                ensureClerkReady()
+                    .then(() => {
+                        renderAuthUI();
+                        if (window.Clerk && typeof window.Clerk.addListener === 'function') {
+                            window.Clerk.addListener(() => renderAuthUI());
+                        }
+                    })
+                    .catch(() => renderAuthUI());
+            });
+            window.addEventListener('focus', renderAuthUI);
+            document.addEventListener('visibilitychange', () => {
+                if (!document.hidden) renderAuthUI();
+            });
+        })();
+  </script>
+</body>
+</html>
